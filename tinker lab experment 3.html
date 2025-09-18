@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Marathon Registration Portal</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    color: #000;
+  }
+
+  h1 {
+  color: black;
+  text-align: left;
+  margin-left: 30px;
+  font-size: 32px;
+}
+
+  legend {
+    color: white;
+    text-shadow: 1px 1px 2px #000;
+  }
+</style>
+</head>
+<body>
+<img src="C:\Users\Sunil\Downloads\ChatGPT Image Sep 11, 2025, 02_28_23 AM.png" 
+alt="Background" 
+style="position: fixed; z-index: -1; width: 100%; height: 100%; object-fit: cover;">
+
+  <h1>🏃 Marathon Registration Portal</h1>
+
+  <!-- Section 1: Participant Info -->
+  <fieldset>
+    <legend>👤 Participant Information</legend>
+    <label>Full Name:</label><br>
+    <input type="text" name="fullname" required><br><br>
+
+    <label>Age:</label><br>
+    <input type="number" name="age" min="5" max="100" required><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other<br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Phone:</label><br>
+    <input type="tel" name="phone" pattern="[0-9]{10}" required><br><br>
+  </fieldset>
+
+  <!-- Section 2: Race Details -->
+  <fieldset>
+    <legend>🏅 Race Details</legend>
+    <label>Race Category:</label><br>
+    <select name="category" required>
+      <option value="">--Select--</option>
+      <option value="5k">5K Fun Run</option>
+      <option value="10k">10K Race</option>
+      <option value="half">Half Marathon</option>
+      <option value="full">Full Marathon</option>
+    </select><br><br>
+
+    <label>T-Shirt Size:</label><br>
+    <select name="tshirt" required>
+      <option value="">--Select--</option>
+      <option value="S">Small</option>
+      <option value="M">Medium</option>
+      <option value="L">Large</option>
+      <option value="XL">Extra Large</option>
+    </select><br><br>
+  </fieldset>
+
+  <!-- Section 3: Emergency Contact -->
+  <fieldset>
+    <legend>🚨 Emergency Contact</legend>
+    <label>Contact Name:</label><br>
+    <input type="text" name="emergency_name" required><br><br>
+
+    <label>Relationship:</label><br>
+    <input type="text" name="relationship"><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" name="emergency_phone" pattern="[0-9]{10}" required><br><br>
+  </fieldset>
+
+  <!-- Section 4: Payment Info -->
+  <fieldset>
+    <legend>💳 Payment Information</legend>
+    <label>Payment Method:</label><br>
+    <input type="radio" name="payment" value="upi"> UPI
+    <input type="radio" name="payment" value="card"> Credit/Debit Card
+    <input type="radio" name="payment" value="cash"> Cash on Spot<br><br>
+
+    <label>Transaction ID (if paid):</label><br>
+    <input type="text" name="transaction_id"><br><br>
+  </fieldset>
+
+  <!-- Section 5: Volunteer Sign-Up -->
+  <fieldset>
+    <legend>🙋 Volunteer Sign-Up (Optional)</legend>
+    <label>Would you like to volunteer?</label><br>
+    <input type="checkbox" name="volunteer" value="yes"> Yes<br><br>
+
+    <label>Preferred Role:</label><br>
+    <select name="volunteer_role">
+      <option value="">--Select--</option>
+      <option value="hydration">Hydration Station</option>
+      <option value="medical">Medical Support</option>
+      <option value="crowd">Crowd Management</option>
+      <option value="logistics">Logistics</option>
+    </select><br><br>
+  </fieldset>
+
+  <!-- Submit Button -->
+  <input type="submit" value="Submit Registration">
+</body>
+</html>
